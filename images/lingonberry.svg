@@ -1,0 +1,119 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="berryGrad" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="40%" style="stop-color:#fa5252"/>
+      <stop offset="100%" style="stop-color:#c92a2a"/>
+    </radialGradient>
+    <radialGradient id="berryDark" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#ff8787"/>
+      <stop offset="100%" style="stop-color:#a61e2e"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8ce99a"/>
+      <stop offset="50%" style="stop-color:#51cf66"/>
+      <stop offset="100%" style="stop-color:#2f9e44"/>
+    </linearGradient>
+    <linearGradient id="leafDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#69db7c"/>
+      <stop offset="100%" style="stop-color:#37b24d"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Stem branch -->
+  <path d="M40 140 Q60 135, 80 130 Q100 125, 120 122" 
+        stroke="#5a3d2b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M80 130 Q75 120, 70 110" 
+        stroke="#5a3d2b" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M100 125 Q105 115, 108 105" 
+        stroke="#5a3d2b" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Leaves (characteristic oval lingonberry leaves) -->
+  <!-- Lower leaves -->
+  <ellipse cx="55" cy="138" rx="12" ry="6" fill="url(#leafDark)" transform="rotate(-15 55 138)"/>
+  <path d="M45 138 Q55 140, 65 138" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  
+  <ellipse cx="75" cy="128" rx="11" ry="5.5" fill="url(#leafGrad)" transform="rotate(-10 75 128)"/>
+  <path d="M66 128 Q75 130, 84 128" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  
+  <ellipse cx="95" cy="122" rx="10" ry="5" fill="url(#leafDark)" transform="rotate(-5 95 122)"/>
+  <path d="M87 122 Q95 124, 103 122" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  
+  <ellipse cx="115" cy="120" rx="11" ry="5.5" fill="url(#leafGrad)" transform="rotate(5 115 120)"/>
+  <path d="M106 120 Q115 122, 124 120" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  
+  <!-- Upper leaves -->
+  <ellipse cx="68" cy="108" rx="9" ry="4.5" fill="url(#leafGrad)" transform="rotate(-20 68 108)"/>
+  <path d="M60 108 Q68 110, 76 108" stroke="#1b7a2e" stroke-width="0.7" fill="none"/>
+  
+  <ellipse cx="106" cy="102" rx="9" ry="4.5" fill="url(#leafDark)" transform="rotate(10 106 102)"/>
+  <path d="M98 102 Q106 104, 114 102" stroke="#1b7a2e" stroke-width="0.7" fill="none"/>
+  
+  <!-- Berries cluster -->
+  <!-- Back row berries -->
+  <circle cx="65" cy="95" r="8" fill="url(#berryDark)"/>
+  <circle cx="85" cy="88" r="8.5" fill="url(#berryDark)"/>
+  <circle cx="105" cy="85" r="8" fill="url(#berryDark)"/>
+  <circle cx="125" cy="90" r="7.5" fill="url(#berryDark)"/>
+  
+  <!-- Middle row berries -->
+  <circle cx="58" cy="102" r="8.5" fill="url(#berryGrad)"/>
+  <circle cx="78" cy="95" r="9" fill="url(#berryGrad)"/>
+  <circle cx="98" cy="92" r="9.5" fill="url(#berryGrad)"/>
+  <circle cx="118" cy="96" r="8.5" fill="url(#berryGrad)"/>
+  <circle cx="135" cy="100" r="7.5" fill="url(#berryGrad)"/>
+  
+  <!-- Front row berries (most prominent) -->
+  <circle cx="70" cy="108" r="9" fill="url(#berryGrad)"/>
+  <circle cx="90" cy="102" r="10" fill="url(#berryGrad)"/>
+  <circle cx="110" cy="105" r="9.5" fill="url(#berryGrad)"/>
+  <circle cx="128" cy="108" r="8" fill="url(#berryGrad)"/>
+  
+  <!-- Bottom berries -->
+  <circle cx="82" cy="115" r="8.5" fill="url(#berryDark)"/>
+  <circle cx="100" cy="112" r="9" fill="url(#berryDark)"/>
+  <circle cx="118" cy="115" r="8" fill="url(#berryDark)"/>
+  
+  <!-- Very bottom -->
+  <circle cx="92" cy="122" r="7.5" fill="url(#berryDark)"/>
+  <circle cx="108" cy="122" r="7" fill="url(#berryDark)"/>
+  
+  <!-- Berry highlights (glossy effect) -->
+  <g fill="rgba(255,255,255,0.6)">
+    <ellipse cx="63" cy="92" rx="3" ry="2.5"/>
+    <ellipse cx="83" cy="85" rx="3.5" ry="3"/>
+    <ellipse cx="103" cy="82" rx="3" ry="2.5"/>
+    <ellipse cx="56" cy="99" rx="3.5" ry="3"/>
+    <ellipse cx="76" cy="92" rx="4" ry="3.5"/>
+    <ellipse cx="96" cy="89" rx="4" ry="3.5"/>
+    <ellipse cx="68" cy="105" rx="4" ry="3.5"/>
+    <ellipse cx="88" cy="99" rx="4.5" ry="4"/>
+    <ellipse cx="108" cy="102" rx="4" ry="3.5"/>
+    <ellipse cx="80" cy="112" rx="3.5" ry="3"/>
+    <ellipse cx="98" cy="109" rx="4" ry="3.5"/>
+  </g>
+  
+  <!-- Secondary softer highlights -->
+  <g fill="rgba(255,255,255,0.3)">
+    <ellipse cx="123" cy="88" rx="2.5" ry="2"/>
+    <ellipse cx="133" cy="97" rx="2.5" ry="2"/>
+    <ellipse cx="116" cy="93" rx="3" ry="2.5"/>
+    <ellipse cx="126" cy="105" rx="3" ry="2.5"/>
+    <ellipse cx="116" cy="112" rx="3" ry="2.5"/>
+    <ellipse cx="90" cy="119" rx="3" ry="2.5"/>
+    <ellipse cx="106" cy="119" rx="2.5" ry="2"/>
+  </g>
+  
+  <!-- Shadows between berries for depth -->
+  <g fill="rgba(0,0,0,0.12)">
+    <circle cx="72" cy="98" r="2"/>
+    <circle cx="92" cy="95" r="2.5"/>
+    <circle cx="85" cy="105" r="2.5"/>
+    <circle cx="102" cy="100" r="2.5"/>
+    <circle cx="95" cy="115" r="2"/>
+    <circle cx="110" cy="110" r="2"/>
+  </g>
+  
+  <!-- Overall cluster highlight -->
+  <ellipse cx="85" cy="100" rx="35" ry="25" fill="rgba(255,255,255,0.05)" transform="rotate(-10 85 100)"/>
+</svg>

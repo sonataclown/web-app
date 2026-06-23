@@ -1,0 +1,175 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="drupeletGrad" cx="30%" cy="30%">
+      <stop offset="0%" style="stop-color:#6b4c7a"/>
+      <stop offset="30%" style="stop-color:#4a2d5c"/>
+      <stop offset="70%" style="stop-color:#2d1b3d"/>
+      <stop offset="100%" style="stop-color:#1a0f24"/>
+    </radialGradient>
+    <radialGradient id="drupeletDark" cx="30%" cy="30%">
+      <stop offset="0%" style="stop-color:#5a3d6b"/>
+      <stop offset="100%" style="stop-color:#0f0a15"/>
+    </radialGradient>
+    <radialGradient id="drupeletLight" cx="30%" cy="30%">
+      <stop offset="0%" style="stop-color:#8b6b9a"/>
+      <stop offset="50%" style="stop-color:#5a3d6b"/>
+      <stop offset="100%" style="stop-color:#2d1b3d"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8ce99a"/>
+      <stop offset="50%" style="stop-color:#51cf66"/>
+      <stop offset="100%" style="stop-color:#2f9e44"/>
+    </linearGradient>
+    <radialGradient id="highlightGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.8)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Green calyx (leaves) at top -->
+  <g>
+    <!-- Center stem -->
+    <rect x="97" y="20" width="6" height="25" rx="3" fill="#2f9e44"/>
+    
+    <!-- Leaves radiating from center -->
+    <path d="M100 45 C90 35, 70 28, 60 32 C68 36, 82 42, 97 48Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    <path d="M100 45 C110 35, 130 28, 140 32 C132 36, 118 42, 103 48Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    <path d="M100 45 C88 38, 65 35, 55 42 C65 44, 82 46, 97 47Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    <path d="M100 45 C112 38, 135 35, 145 42 C135 44, 118 46, 103 47Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    <path d="M100 45 C92 40, 75 48, 68 58 C75 52, 88 47, 98 46Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    <path d="M100 45 C108 40, 125 48, 132 58 C125 52, 112 47, 102 46Z" fill="url(#leafGrad)" stroke="#1b7a2e" stroke-width="0.5"/>
+    
+    <!-- Leaf veins -->
+    <path d="M100 45 C92 38, 78 32, 65 34" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 45 C108 38, 122 32, 135 34" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 45 C86 40, 68 38, 58 43" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 45 C114 40, 132 38, 142 43" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  </g>
+  
+  <!-- Blackberry body - drupelets arranged in conical shape -->
+  <!-- Top row (smallest) -->
+  <circle cx="88" cy="58" r="7" fill="url(#drupeletGrad)"/>
+  <circle cx="100" cy="55" r="7.5" fill="url(#drupeletGrad)"/>
+  <circle cx="112" cy="58" r="7" fill="url(#drupeletGrad)"/>
+  
+  <!-- Second row -->
+  <circle cx="80" cy="68" r="8" fill="url(#drupeletGrad)"/>
+  <circle cx="93" cy="65" r="8.5" fill="url(#drupeletGrad)"/>
+  <circle cx="107" cy="65" r="8.5" fill="url(#drupeletGrad)"/>
+  <circle cx="120" cy="68" r="8" fill="url(#drupeletGrad)"/>
+  
+  <!-- Third row -->
+  <circle cx="73" cy="80" r="8.5" fill="url(#drupeletGrad)"/>
+  <circle cx="86" cy="77" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="100" cy="75" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="114" cy="77" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="127" cy="80" r="8.5" fill="url(#drupeletGrad)"/>
+  
+  <!-- Fourth row (widest) -->
+  <circle cx="68" cy="93" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="82" cy="90" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="96" cy="88" r="10" fill="url(#drupeletGrad)"/>
+  <circle cx="110" cy="88" r="10" fill="url(#drupeletGrad)"/>
+  <circle cx="124" cy="90" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="135" cy="93" r="8.5" fill="url(#drupeletGrad)"/>
+  
+  <!-- Fifth row -->
+  <circle cx="70" cy="107" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="84" cy="104" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="98" cy="102" r="10" fill="url(#drupeletGrad)"/>
+  <circle cx="112" cy="102" r="10" fill="url(#drupeletGrad)"/>
+  <circle cx="126" cy="104" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="138" cy="107" r="8.5" fill="url(#drupeletGrad)"/>
+  
+  <!-- Sixth row -->
+  <circle cx="73" cy="120" r="8.5" fill="url(#drupeletGrad)"/>
+  <circle cx="87" cy="118" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="101" cy="116" r="9.5" fill="url(#drupeletGrad)"/>
+  <circle cx="115" cy="116" r="9" fill="url(#drupeletGrad)"/>
+  <circle cx="129" cy="118" r="8.5" fill="url(#drupeletGrad)"/>
+  
+  <!-- Seventh row -->
+  <circle cx="78" cy="132" r="8" fill="url(#drupeletDark)"/>
+  <circle cx="92" cy="130" r="8.5" fill="url(#drupeletDark)"/>
+  <circle cx="106" cy="129" r="8.5" fill="url(#drupeletDark)"/>
+  <circle cx="120" cy="130" r="8" fill="url(#drupeletDark)"/>
+  
+  <!-- Bottom row (tapering) -->
+  <circle cx="85" cy="143" r="7.5" fill="url(#drupeletDark)"/>
+  <circle cx="98" cy="142" r="8" fill="url(#drupeletDark)"/>
+  <circle cx="111" cy="142" r="7.5" fill="url(#drupeletDark)"/>
+  
+  <!-- Very bottom -->
+  <circle cx="92" cy="153" r="7" fill="url(#drupeletDark)"/>
+  <circle cx="104" cy="152" r="7" fill="url(#drupeletDark)"/>
+  <circle cx="98" cy="160" r="6" fill="url(#drupeletDark)"/>
+  
+  <!-- Bright highlights on drupelets (characteristic glossy blackberry) -->
+  <g fill="rgba(255,255,255,0.7)">
+    <ellipse cx="86" cy="56" rx="2.5" ry="2"/>
+    <ellipse cx="98" cy="53" rx="3" ry="2.5"/>
+    <ellipse cx="78" cy="66" rx="3" ry="2.5"/>
+    <ellipse cx="91" cy="63" rx="3.5" ry="3"/>
+    <ellipse cx="71" cy="78" rx="3.5" ry="3"/>
+    <ellipse cx="84" cy="75" rx="4" ry="3.5"/>
+    <ellipse cx="98" cy="73" rx="4" ry="3.5"/>
+    <ellipse cx="66" cy="91" rx="4" ry="3.5"/>
+    <ellipse cx="80" cy="88" rx="4.5" ry="4"/>
+    <ellipse cx="94" cy="86" rx="4.5" ry="4"/>
+    <ellipse cx="68" cy="105" rx="4" ry="3.5"/>
+    <ellipse cx="82" cy="102" rx="4.5" ry="4"/>
+    <ellipse cx="96" cy="100" rx="5" ry="4.5"/>
+  </g>
+  
+  <!-- Secondary highlights (softer, purple-tinted) -->
+  <g fill="rgba(180,160,200,0.4)">
+    <ellipse cx="110" cy="56" rx="2.5" ry="2"/>
+    <ellipse cx="118" cy="66" rx="3" ry="2.5"/>
+    <ellipse cx="125" cy="78" rx="3.5" ry="3"/>
+    <ellipse cx="133" cy="91" rx="3.5" ry="3"/>
+    <ellipse cx="108" cy="73" rx="4" ry="3.5"/>
+    <ellipse cx="122" cy="88" rx="4.5" ry="4"/>
+    <ellipse cx="110" cy="86" rx="4.5" ry="4"/>
+    <ellipse cx="136" cy="105" rx="3.5" ry="3"/>
+    <ellipse cx="124" cy="102" rx="4" ry="3.5"/>
+    <ellipse cx="110" cy="100" rx="4.5" ry="4"/>
+    <ellipse cx="113" cy="116" rx="4" ry="3.5"/>
+    <ellipse cx="127" cy="118" rx="3.5" ry="3"/>
+    <ellipse cx="104" cy="129" rx="4" ry="3.5"/>
+    <ellipse cx="118" cy="130" rx="3.5" ry="3"/>
+    <ellipse cx="109" cy="142" rx="3.5" ry="3"/>
+    <ellipse cx="102" cy="152" rx="3" ry="2.5"/>
+  </g>
+  
+  <!-- Tiny specular highlights (very bright spots) -->
+  <g fill="rgba(255,255,255,0.95)">
+    <circle cx="86" cy="55" r="1.5"/>
+    <circle cx="98" cy="52" r="1.8"/>
+    <circle cx="91" cy="62" r="2"/>
+    <circle cx="84" cy="74" r="2.2"/>
+    <circle cx="98" cy="72" r="2.3"/>
+    <circle cx="80" cy="87" r="2.5"/>
+    <circle cx="96" cy="85" r="2.5"/>
+    <circle cx="82" cy="101" r="2.5"/>
+    <circle cx="96" cy="99" r="2.8"/>
+  </g>
+  
+  <!-- Shadows between drupelets for depth -->
+  <g fill="rgba(0,0,0,0.3)">
+    <circle cx="92" cy="70" r="2"/>
+    <circle cx="100" cy="80" r="2.5"/>
+    <circle cx="92" cy="95" r="2.5"/>
+    <circle cx="100" cy="108" r="2.5"/>
+    <circle cx="108" cy="95" r="2.5"/>
+    <circle cx="85" cy="110" r="2"/>
+    <circle cx="100" cy="122" r="2.5"/>
+    <circle cx="100" cy="135" r="2"/>
+    <circle cx="98" cy="148" r="2"/>
+  </g>
+  
+  <!-- Overall body highlight (left side) -->
+  <ellipse cx="88" cy="100" rx="30" ry="40" fill="rgba(255,255,255,0.05)" transform="rotate(-15 88 100)"/>
+  
+  <!-- Purple reflection on right side -->
+  <ellipse cx="115" cy="105" rx="20" ry="35" fill="rgba(139,107,154,0.1)" transform="rotate(15 115 105)"/>
+</svg>

@@ -1,0 +1,97 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="strawberryGrad" cx="40%" cy="35%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="50%" style="stop-color:#e03131"/>
+      <stop offset="100%" style="stop-color:#c92a2a"/>
+    </radialGradient>
+    <radialGradient id="leafGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#69db7c"/>
+      <stop offset="100%" style="stop-color:#2f9e44"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Strawberry body -->
+  <path d="M100 170 C60 150, 45 120, 48 90 C50 65, 65 50, 100 50 C135 50, 150 65, 152 90 C155 120, 140 150, 100 170Z" 
+        fill="url(#strawberryGrad)"/>
+  
+  <!-- Seeds (achenes) -->
+  <g fill="#ffd43b" opacity="0.9">
+    <ellipse cx="75" cy="75" rx="2.5" ry="3.5" transform="rotate(-15 75 75)"/>
+    <ellipse cx="90" cy="68" rx="2.5" ry="3.5" transform="rotate(-5 90 68)"/>
+    <ellipse cx="110" cy="68" rx="2.5" ry="3.5" transform="rotate(5 110 68)"/>
+    <ellipse cx="125" cy="75" rx="2.5" ry="3.5" transform="rotate(15 125 75)"/>
+    
+    <ellipse cx="65" cy="90" rx="2.5" ry="3.5" transform="rotate(-20 65 90)"/>
+    <ellipse cx="82" cy="83" rx="2.5" ry="3.5" transform="rotate(-10 82 83)"/>
+    <ellipse cx="100" cy="80" rx="2.5" ry="3.5"/>
+    <ellipse cx="118" cy="83" rx="2.5" ry="3.5" transform="rotate(10 118 83)"/>
+    <ellipse cx="135" cy="90" rx="2.5" ry="3.5" transform="rotate(20 135 90)"/>
+    
+    <ellipse cx="60" cy="105" rx="2.5" ry="3.5" transform="rotate(-20 60 105)"/>
+    <ellipse cx="78" cy="98" rx="2.5" ry="3.5" transform="rotate(-10 78 98)"/>
+    <ellipse cx="95" cy="95" rx="2.5" ry="3.5" transform="rotate(-5 95 95)"/>
+    <ellipse cx="112" cy="97" rx="2.5" ry="3.5" transform="rotate(8 112 97)"/>
+    <ellipse cx="130" cy="103" rx="2.5" ry="3.5" transform="rotate(18 130 103)"/>
+    
+    <ellipse cx="62" cy="120" rx="2.5" ry="3.5" transform="rotate(-18 62 120)"/>
+    <ellipse cx="80" cy="113" rx="2.5" ry="3.5" transform="rotate(-8 80 113)"/>
+    <ellipse cx="100" cy="110" rx="2.5" ry="3.5"/>
+    <ellipse cx="120" cy="113" rx="2.5" ry="3.5" transform="rotate(8 120 113)"/>
+    <ellipse cx="138" cy="120" rx="2.5" ry="3.5" transform="rotate(18 138 120)"/>
+    
+    <ellipse cx="70" cy="135" rx="2.5" ry="3.5" transform="rotate(-15 70 135)"/>
+    <ellipse cx="88" cy="128" rx="2.5" ry="3.5" transform="rotate(-5 88 128)"/>
+    <ellipse cx="108" cy="128" rx="2.5" ry="3.5" transform="rotate(5 108 128)"/>
+    <ellipse cx="128" cy="135" rx="2.5" ry="3.5" transform="rotate(15 128 135)"/>
+    
+    <ellipse cx="82" cy="148" rx="2.5" ry="3.5" transform="rotate(-8 82 148)"/>
+    <ellipse cx="100" cy="145" rx="2.5" ry="3.5"/>
+    <ellipse cx="118" cy="148" rx="2.5" ry="3.5" transform="rotate(8 118 148)"/>
+    
+    <ellipse cx="92" cy="158" rx="2" ry="3"/>
+    <ellipse cx="108" cy="158" rx="2" ry="3"/>
+  </g>
+  
+  <!-- Seed shadows for depth -->
+  <g fill="#a61e1e" opacity="0.4">
+    <ellipse cx="75" cy="77" rx="2.5" ry="2"/>
+    <ellipse cx="90" cy="70" rx="2.5" ry="2"/>
+    <ellipse cx="110" cy="70" rx="2.5" ry="2"/>
+    <ellipse cx="125" cy="77" rx="2.5" ry="2"/>
+    <ellipse cx="65" cy="92" rx="2.5" ry="2"/>
+    <ellipse cx="82" cy="85" rx="2.5" ry="2"/>
+    <ellipse cx="100" cy="82" rx="2.5" ry="2"/>
+    <ellipse cx="118" cy="85" rx="2.5" ry="2"/>
+    <ellipse cx="135" cy="92" rx="2.5" ry="2"/>
+    <ellipse cx="60" cy="107" rx="2.5" ry="2"/>
+    <ellipse cx="78" cy="100" rx="2.5" ry="2"/>
+    <ellipse cx="100" cy="97" rx="2.5" ry="2"/>
+    <ellipse cx="120" cy="100" rx="2.5" ry="2"/>
+    <ellipse cx="138" cy="107" rx="2.5" ry="2"/>
+  </g>
+  
+  <!-- Leaves (calyx) - symmetric and beautiful -->
+  <g>
+    <!-- Center stem -->
+    <rect x="98" y="30" width="4" height="25" rx="2" fill="#2f9e44"/>
+    
+    <!-- Main leaves radiating from center -->
+    <path d="M100 52 C95 35, 80 25, 70 28 C75 32, 85 40, 95 52Z" fill="url(#leafGrad)"/>
+    <path d="M100 52 C105 35, 120 25, 130 28 C125 32, 115 40, 105 52Z" fill="url(#leafGrad)"/>
+    <path d="M100 52 C90 38, 65 35, 55 42 C62 44, 78 48, 95 52Z" fill="url(#leafGrad)"/>
+    <path d="M100 52 C110 38, 135 35, 145 42 C138 44, 122 48, 105 52Z" fill="url(#leafGrad)"/>
+    <path d="M100 52 C92 42, 72 45, 62 55 C70 54, 85 52, 97 52Z" fill="url(#leafGrad)"/>
+    <path d="M100 52 C108 42, 128 45, 138 55 C130 54, 115 52, 103 52Z" fill="url(#leafGrad)"/>
+    
+    <!-- Leaf veins -->
+    <path d="M100 50 C93 40, 82 32, 73 30" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 50 C107 40, 118 32, 127 30" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 50 C88 42, 70 40, 60 44" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+    <path d="M100 50 C112 42, 130 40, 140 44" stroke="#1b7a2e" stroke-width="0.8" fill="none"/>
+  </g>
+  
+  <!-- Body highlights -->
+  <ellipse cx="80" cy="80" rx="12" ry="18" fill="rgba(255,255,255,0.15)" transform="rotate(-20 80 80)"/>
+  <ellipse cx="75" cy="75" rx="6" ry="10" fill="rgba(255,255,255,0.2)" transform="rotate(-20 75 75)"/>
+</svg>

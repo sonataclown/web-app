@@ -1,0 +1,125 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="cranberryGrad" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#ff8787"/>
+      <stop offset="30%" style="stop-color:#fa5252"/>
+      <stop offset="70%" style="stop-color:#e03131"/>
+      <stop offset="100%" style="stop-color:#a61e2e"/>
+    </radialGradient>
+    <radialGradient id="cranberryLight" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#ffa8a8"/>
+      <stop offset="50%" style="stop-color:#ff6b6b"/>
+      <stop offset="100%" style="stop-color:#c92a2a"/>
+    </radialGradient>
+    <radialGradient id="cranberryDark" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="100%" style="stop-color:#8b1a1a"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8ce99a"/>
+      <stop offset="100%" style="stop-color:#2f9e44"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#5a3d2b"/>
+      <stop offset="100%" style="stop-color:#7a5230"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Main branch -->
+  <path d="M30 120 Q50 115, 70 112 Q90 110, 110 110" 
+        stroke="url(#stemGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M70 112 Q75 100, 78 88" 
+        stroke="url(#stemGrad)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M90 110 Q95 98, 98 85" 
+        stroke="url(#stemGrad)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M110 110 Q115 100, 118 90" 
+        stroke="url(#stemGrad)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Leaves (small, oval, characteristic of cranberry) -->
+  <ellipse cx="50" cy="118" rx="8" ry="4" fill="url(#leafGrad)" transform="rotate(-10 50 118)"/>
+  <path d="M43 118 Q50 120, 57 118" stroke="#1b7a2e" stroke-width="0.7" fill="none"/>
+  
+  <ellipse cx="85" cy="108" rx="7" ry="3.5" fill="url(#leafGrad)" transform="rotate(-5 85 108)"/>
+  <path d="M79 108 Q85 110, 91 108" stroke="#1b7a2e" stroke-width="0.7" fill="none"/>
+  
+  <ellipse cx="105" cy="108" rx="7" ry="3.5" fill="url(#leafGrad)" transform="rotate(5 105 108)"/>
+  <path d="M99 108 Q105 110, 111 108" stroke="#1b7a2e" stroke-width="0.7" fill="none"/>
+  
+  <!-- Cranberry berries cluster -->
+  <!-- Back row (smaller, darker) -->
+  <circle cx="65" cy="95" r="7" fill="url(#cranberryDark)"/>
+  <circle cx="85" cy="88" r="7.5" fill="url(#cranberryDark)"/>
+  <circle cx="105" cy="85" r="7" fill="url(#cranberryDark)"/>
+  <circle cx="125" cy="90" r="6.5" fill="url(#cranberryDark)"/>
+  
+  <!-- Middle row -->
+  <circle cx="58" cy="102" r="7.5" fill="url(#cranberryLight)"/>
+  <circle cx="78" cy="95" r="8" fill="url(#cranberryLight)"/>
+  <circle cx="98" cy="92" r="8.5" fill="url(#cranberryLight)"/>
+  <circle cx="118" cy="96" r="7.5" fill="url(#cranberryLight)"/>
+  <circle cx="135" cy="100" r="6.5" fill="url(#cranberryDark)"/>
+  
+  <!-- Front row (largest, most prominent) -->
+  <circle cx="70" cy="108" r="8.5" fill="url(#cranberryGrad)"/>
+  <circle cx="90" cy="102" r="9" fill="url(#cranberryGrad)"/>
+  <circle cx="110" cy="105" r="8.5" fill="url(#cranberryGrad)"/>
+  <circle cx="128" cy="108" r="7.5" fill="url(#cranberryGrad)"/>
+  
+  <!-- Bottom berries -->
+  <circle cx="82" cy="115" r="8" fill="url(#cranberryLight)"/>
+  <circle cx="100" cy="112" r="8.5" fill="url(#cranberryLight)"/>
+  <circle cx="118" cy="115" r="7.5" fill="url(#cranberryLight)"/>
+  
+  <!-- Very bottom -->
+  <circle cx="92" cy="122" r="7" fill="url(#cranberryDark)"/>
+  <circle cx="108" cy="122" r="6.5" fill="url(#cranberryDark)"/>
+  
+  <!-- Berry highlights (glossy effect) -->
+  <g fill="rgba(255,255,255,0.7)">
+    <ellipse cx="63" cy="93" rx="2.5" ry="2"/>
+    <ellipse cx="83" cy="86" rx="3" ry="2.5"/>
+    <ellipse cx="103" cy="83" rx="2.5" ry="2"/>
+    <ellipse cx="56" cy="100" rx="3" ry="2.5"/>
+    <ellipse cx="76" cy="93" rx="3.5" ry="3"/>
+    <ellipse cx="96" cy="90" rx="3.5" ry="3"/>
+    <ellipse cx="116" cy="94" rx="3" ry="2.5"/>
+    <ellipse cx="68" cy="106" rx="3.5" ry="3"/>
+    <ellipse cx="88" cy="100" rx="4" ry="3.5"/>
+    <ellipse cx="108" cy="103" rx="3.5" ry="3"/>
+    <ellipse cx="80" cy="113" rx="3.5" ry="3"/>
+    <ellipse cx="98" cy="110" rx="4" ry="3.5"/>
+  </g>
+  
+  <!-- Secondary softer highlights -->
+  <g fill="rgba(255,255,255,0.35)">
+    <ellipse cx="123" cy="88" rx="2" ry="1.8"/>
+    <ellipse cx="133" cy="98" rx="2" ry="1.8"/>
+    <ellipse cx="126" cy="106" rx="2.5" ry="2"/>
+    <ellipse cx="116" cy="113" rx="2.5" ry="2"/>
+    <ellipse cx="90" cy="120" rx="2.5" ry="2"/>
+    <ellipse cx="106" cy="120" rx="2" ry="1.8"/>
+  </g>
+  
+  <!-- Characteristic cranberry "eye" (small indentation at bottom) -->
+  <g fill="rgba(0,0,0,0.2)">
+    <circle cx="65" cy="102" r="1.5"/>
+    <circle cx="85" cy="95" r="1.5"/>
+    <circle cx="105" cy="92" r="1.5"/>
+    <circle cx="78" cy="115" r="1.8"/>
+    <circle cx="100" cy="112" r="1.8"/>
+    <circle cx="92" cy="129" r="1.5"/>
+  </g>
+  
+  <!-- Shadows between berries for depth -->
+  <g fill="rgba(0,0,0,0.15)">
+    <circle cx="72" cy="98" r="2"/>
+    <circle cx="92" cy="95" r="2.5"/>
+    <circle cx="85" cy="105" r="2.5"/>
+    <circle cx="102" cy="100" r="2.5"/>
+    <circle cx="95" cy="115" r="2"/>
+    <circle cx="110" cy="110" r="2"/>
+  </g>
+  
+  <!-- Overall cluster highlight -->
+  <ellipse cx="90" cy="100" rx="40" ry="30" fill="rgba(255,255,255,0.05)" transform="rotate(-5 90 100)"/>
+</svg>
